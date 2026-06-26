@@ -1,0 +1,45 @@
+name: volcano_chaos
+description: "Volcano Chaos - mineral sorting puzzle game."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.12.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  webview_flutter: ^4.10.0
+  shared_preferences: ^2.5.3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  flutter_launcher_icons: ^0.14.4
+
+flutter_launcher_icons:
+  android: true
+  ios: false
+  image_path: "assets/icon.png"
+  adaptive_icon_background: "assets/icon.png"
+  adaptive_icon_foreground: "assets/icon_foreground.png"
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/bg.webp
+    - assets/game_name.png
+    - assets/glass_tube_container.webp
+    - assets/Vertical_LoadingScreen.webp
+    - assets/Horizontal_LoadingScreen.webp
+    - assets/icon.png
+    - assets/volcano_character.webp
+    - assets/minerals/ruby.png
+    - assets/minerals/emerald.png
+    - assets/minerals/sapphire.png
+    - assets/minerals/obsidian.png
+    - assets/minerals/gold.png
