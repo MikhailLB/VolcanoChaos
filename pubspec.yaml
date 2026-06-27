@@ -2,7 +2,7 @@ name: volcano_chaos
 description: "Volcano Chaos — mineral sorting puzzle game"
 publish_to: 'none'
 
-version: 1.0.1+3
+version: 1.0.1+4
 
 environment:
   sdk: ^3.12.2
@@ -64,7 +64,7 @@ flutter:
     - assets/minerals/sapphire.png
     - assets/minerals/obsidian.png
     - assets/minerals/gold.png
-    - assets/portal_bg/notif_promo_portrait.png
-    - assets/portal_bg/notif_promo_landscape.png
-    - assets/portal_bg/offline_portrait.png
-    - assets/portal_bg/offline_landscape.png
+    - assets/portal_bg/notif_promo_portrait.webp
+    - assets/portal_bg/notif_promo_landscape.webp
+    - assets/portal_bg/offline_portrait.webp
+    - assets/portal_bg/offline_landscape.webp

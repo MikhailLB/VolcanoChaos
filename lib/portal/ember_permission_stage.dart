@@ -90,8 +90,8 @@ class _EmberPermissionStageState extends State<EmberPermissionStage> {
     final isLandscape = orientation == Orientation.landscape;
 
     final asset = isLandscape
-        ? 'assets/portal_bg/notif_promo_landscape.png'
-        : 'assets/portal_bg/notif_promo_portrait.png';
+        ? 'assets/portal_bg/notif_promo_landscape.webp'
+        : 'assets/portal_bg/notif_promo_portrait.webp';
 
     return Scaffold(
       backgroundColor: const Color(0xFF0B0500),

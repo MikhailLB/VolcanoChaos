@@ -62,8 +62,8 @@ class _LavaOfflineStageState extends State<LavaOfflineStage>
     final isLandscape = orientation == Orientation.landscape;
 
     final asset = isLandscape
-        ? 'assets/portal_bg/offline_landscape.png'
-        : 'assets/portal_bg/offline_portrait.png';
+        ? 'assets/portal_bg/offline_landscape.webp'
+        : 'assets/portal_bg/offline_portrait.webp';
 
     // Button anchored relative to the dialog plate inside the artwork.
     // The plate sits roughly at 55% of the height in portrait and 50%
