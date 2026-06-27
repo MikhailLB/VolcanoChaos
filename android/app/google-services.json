@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1038163769655",
+    "project_id": "volcanochaos",
+    "storage_bucket": "volcanochaos.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1038163769655:android:18b69b676e90cb504f82b2",
+        "android_client_info": {
+          "package_name": "com.volcanochaos.chaosmelt"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAJUOm4pBS24lyq3iVMAaxi6LK9eNPf07w"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

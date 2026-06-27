@@ -47,3 +47,9 @@ app.*.map.json
 # Signing
 /android/key.properties
 /android/app/*.jks
+
+# iOS Firebase config — never committed (provisioned per environment).
+/ios/Runner/GoogleService-Info.plist
+
+# Debug-info bundles produced by --obfuscate builds
+/build/debug_info/
